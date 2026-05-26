@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RS Bike Recondition House</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial;
+    }
+
+    body{
+      background:#111827;
+      color:white;
+    }
+
+    nav{
+      background:black;
+      padding:20px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    nav h1{
+      color:red;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+      gap:20px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+    }
+
+    .hero{
+      height:90vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      background:url('https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=1600&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+    }
+
+    .hero h2{
+      font-size:60px;
+      background:rgba(0,0,0,0.5);
+      padding:10px 20px;
+    }
+
+    .hero p{
+      margin-top:15px;
+      background:rgba(0,0,0,0.5);
+      padding:10px;
+    }
+
+    .btn{
+      margin-top:20px;
+      padding:12px 25px;
+      background:red;
+      color:white;
+      text-decoration:none;
+      border-radius:8px;
+    }
+
+    .section{
+      padding:80px 10%;
+    }
+
+    .title{
+      text-align:center;
+      margin-bottom:40px;
+      color:red;
+      font-size:40px;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:#1f2937;
+      padding:30px;
+      border-radius:10px;
+    }
+
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .gallery img{
+      width:100%;
+      height:250px;
+      object-fit:cover;
+      border-radius:10px;
+    }
+
+    footer{
+      background:black;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <h1>RS Bike</h1>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Gallery</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="hero">
+  <h2>RS Bike Recondition House</h2>
+  <p>Buy & Sell Recondition Bikes</p>
+  <a href="#" class="btn">Contact Us</a>
+</div>
+
+<section class="section">
+  <h2 class="title">Our Services</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Bike Reconditioning</h3>
+      <p>Professional bike repairing and polishing service.</p>
+    </div>
+
+    <div class="card">
+      <h3>Buy & Sell Bikes</h3>
+      <p>Affordable second-hand bikes with best condition.</p>
+    </div>
+
+    <div class="card">
+      <h3>Bike Servicing</h3>
+      <p>Complete bike maintenance and servicing.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="title">Our Bikes</h2>
+
+  <div class="gallery">
+
+  <img src="/static/images/bike1.jpeg">
+  <img src="/static/images/bike2.jpeg">
+  <img src="/static/images/bike3.jpeg">
+
+</div>
+</section>
+
+<footer>
+  <h3>RS Bike Recondition House</h3>
+  <p>📍 Kathmandu, Nepal</p>
+  <p>📞 +977-9803076820</p>
+</footer>
+
+</body>
+</html>
